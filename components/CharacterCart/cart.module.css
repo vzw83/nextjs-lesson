@@ -1,0 +1,10 @@
+.cart {
+    color: #ffffff;
+    padding: 20px;
+    background-color: #bd3cdd;
+    border: 2px solid black;
+    border-radius: 4px;
+    row-gap: 20px;
+    text-align: center;
+    /*overflow: hidden;*/
+}
